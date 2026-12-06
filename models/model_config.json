@@ -1,0 +1,9 @@
+{
+  "model_file": "chest_xray_autoencoder_v3.keras",
+  "img_size": 128,
+  "threshold": 0.0042410344,
+  "decision_rule": "anomaly if reconstruction_error < threshold",
+  "test_auc": 0.7053,
+  "test_accuracy": 0.63,
+  "notes": "Anomaly direction is inverted from the usual autoencoder assumption: pneumonia images reconstruct with LOWER error than normal images."
+}
